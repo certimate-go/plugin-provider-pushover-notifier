@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "pushover",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "token",
+        "valueType": "secret",
+        "labelKey": "plugin.pushover.access.token",
+        "required": true,
+        "secret": true
+      },
+      {
+        "name": "userKey",
+        "valueType": "secret",
+        "labelKey": "plugin.pushover.access.userKey",
+        "required": true,
+        "secret": true
+      }
+    ]
+  }
+}
