@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "pushover",
+  "category": "notify",
+  "schema": {
+    "columns": [
+      {
+        "name": "device",
+        "valueType": "text",
+        "labelKey": "plugin.pushover.notify.device"
+      },
+      {
+        "name": "sound",
+        "valueType": "text",
+        "labelKey": "plugin.pushover.notify.sound"
+      },
+      {
+        "name": "priority",
+        "valueType": "select",
+        "labelKey": "plugin.pushover.notify.priority",
+        "default": "0",
+        "options": [
+          {
+            "value": "-2",
+            "labelKey": "plugin.pushover.notify.priority.option.-2"
+          },
+          {
+            "value": "-1",
+            "labelKey": "plugin.pushover.notify.priority.option.-1"
+          },
+          {
+            "value": "0",
+            "labelKey": "plugin.pushover.notify.priority.option.0"
+          },
+          {
+            "value": "1",
+            "labelKey": "plugin.pushover.notify.priority.option.1"
+          }
+        ]
+      }
+    ]
+  }
+}

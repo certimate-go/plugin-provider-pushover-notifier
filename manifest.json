@@ -1,0 +1,14 @@
+{
+  "access_provider_type": "pushover",
+  "binary": "pushover.exe",
+  "capability": "notify",
+  "description": "Send push notifications to Pushover.",
+  "display_name_key": "plugin.pushover.name",
+  "icon": "icon.svg",
+  "protocol_version": 4,
+  "provider_type": "pushover",
+  "usages": [
+    "notification"
+  ],
+  "version": "0.1.0"
+}

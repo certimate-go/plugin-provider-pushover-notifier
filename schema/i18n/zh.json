@@ -1,0 +1,13 @@
+{
+  "plugin.pushover.name": "Pushover",
+  "plugin.pushover.description": "向 Pushover 发送推送通知。",
+  "plugin.pushover.access.token": "应用令牌",
+  "plugin.pushover.access.userKey": "用户或群组密钥",
+  "plugin.pushover.notify.device": "目标设备",
+  "plugin.pushover.notify.sound": "通知铃声",
+  "plugin.pushover.notify.priority": "优先级",
+  "plugin.pushover.notify.priority.option.-2": "最低",
+  "plugin.pushover.notify.priority.option.-1": "低",
+  "plugin.pushover.notify.priority.option.0": "普通",
+  "plugin.pushover.notify.priority.option.1": "高"
+}

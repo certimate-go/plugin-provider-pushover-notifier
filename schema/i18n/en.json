@@ -1,0 +1,13 @@
+{
+  "plugin.pushover.name": "Pushover",
+  "plugin.pushover.description": "Send push notifications to Pushover.",
+  "plugin.pushover.access.token": "Application token",
+  "plugin.pushover.access.userKey": "User or group key",
+  "plugin.pushover.notify.device": "Target device",
+  "plugin.pushover.notify.sound": "Notification sound",
+  "plugin.pushover.notify.priority": "Priority",
+  "plugin.pushover.notify.priority.option.-2": "Lowest",
+  "plugin.pushover.notify.priority.option.-1": "Low",
+  "plugin.pushover.notify.priority.option.0": "Normal",
+  "plugin.pushover.notify.priority.option.1": "High"
+}
